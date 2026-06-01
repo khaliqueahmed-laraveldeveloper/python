@@ -1,4 +1,5 @@
 # create list and print it 
+
 my_list=[1, 2, 2, 4, 5 ]
 print(my_list)
 #ok now find the the length of the list
